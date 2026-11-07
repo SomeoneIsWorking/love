@@ -8,7 +8,7 @@ The engine's [update-only headless mode](headless.md) can run a probed game with
 a display server, graphics, or audio.
 
 The probe consumes [SomeoneIsWorking/lucent](https://github.com/SomeoneIsWorking/lucent)
-at revision `4c72484ff1e0176fe1dedf2803afae3831703afe`. Clone that repository separately,
+at revision `ebd04e30171713a67d9e28ed432134135f150552`. Clone that repository separately,
 check out the recorded revision, and configure this fork with its path:
 
 ```sh

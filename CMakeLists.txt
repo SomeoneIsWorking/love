@@ -91,7 +91,7 @@ option(LOVE_JIT "Use LuaJIT" ${LOVE_DEFAULT_JIT})
 option(LOVE_MPG123 "Use mpg123" TRUE)
 option(LOVE_PROBE "Build the opt-in Lucent-backed probe module" FALSE)
 set(LOVE_LUCENT_DIR "" CACHE PATH "Path to the Lucent source tree when LOVE_PROBE is enabled")
-set(LOVE_LUCENT_REQUIRED_COMMIT "4c72484ff1e0176fe1dedf2803afae3831703afe" CACHE STRING
+set(LOVE_LUCENT_REQUIRED_COMMIT "ebd04e30171713a67d9e28ed432134135f150552" CACHE STRING
 	"Required Lucent revision when LOVE_PROBE is enabled")
 
 if(LOVE_PROBE)
