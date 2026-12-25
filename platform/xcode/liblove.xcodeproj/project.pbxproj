@@ -580,8 +580,11 @@
 		FA0B7EA11A95902C000E1D17 /* Sound.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FA0B7C901A95902C000E1D17 /* Sound.cpp */; };
 		FA0B7EA21A95902C000E1D17 /* Sound.h in Headers */ = {isa = PBXBuildFile; fileRef = FA0B7C911A95902C000E1D17 /* Sound.h */; };
 		FA0B7EA31A95902C000E1D17 /* SoundData.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FA0B7C921A95902C000E1D17 /* SoundData.cpp */; };
+		6B0C7EA31A95902C000E1D17 /* GameBoyChip.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0C7C921A95902C000E1D17 /* GameBoyChip.cpp */; };
 		FA0B7EA41A95902C000E1D17 /* SoundData.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FA0B7C921A95902C000E1D17 /* SoundData.cpp */; };
+		6B0C7EA41A95902C000E1D17 /* GameBoyChip.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0C7C921A95902C000E1D17 /* GameBoyChip.cpp */; };
 		FA0B7EA51A95902C000E1D17 /* SoundData.h in Headers */ = {isa = PBXBuildFile; fileRef = FA0B7C931A95902C000E1D17 /* SoundData.h */; };
+		6B0C7EA51A95902C000E1D17 /* GameBoyChip.h in Headers */ = {isa = PBXBuildFile; fileRef = 6B0C7C931A95902C000E1D17 /* GameBoyChip.h */; };
 		FA0B7EA61A95902C000E1D17 /* wrap_Decoder.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FA0B7C941A95902C000E1D17 /* wrap_Decoder.cpp */; };
 		FA0B7EA71A95902C000E1D17 /* wrap_Decoder.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FA0B7C941A95902C000E1D17 /* wrap_Decoder.cpp */; };
 		FA0B7EA81A95902C000E1D17 /* wrap_Decoder.h in Headers */ = {isa = PBXBuildFile; fileRef = FA0B7C951A95902C000E1D17 /* wrap_Decoder.h */; };
@@ -589,8 +592,11 @@
 		FA0B7EAA1A95902C000E1D17 /* wrap_Sound.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FA0B7C961A95902C000E1D17 /* wrap_Sound.cpp */; };
 		FA0B7EAB1A95902C000E1D17 /* wrap_Sound.h in Headers */ = {isa = PBXBuildFile; fileRef = FA0B7C971A95902C000E1D17 /* wrap_Sound.h */; };
 		FA0B7EAC1A95902C000E1D17 /* wrap_SoundData.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FA0B7C981A95902C000E1D17 /* wrap_SoundData.cpp */; };
+		6B0C7EAC1A95902C000E1D17 /* wrap_GameBoyChip.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0C7C981A95902C000E1D17 /* wrap_GameBoyChip.cpp */; };
 		FA0B7EAD1A95902C000E1D17 /* wrap_SoundData.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FA0B7C981A95902C000E1D17 /* wrap_SoundData.cpp */; };
+		6B0C7EAD1A95902C000E1D17 /* wrap_GameBoyChip.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0C7C981A95902C000E1D17 /* wrap_GameBoyChip.cpp */; };
 		FA0B7EAE1A95902C000E1D17 /* wrap_SoundData.h in Headers */ = {isa = PBXBuildFile; fileRef = FA0B7C991A95902C000E1D17 /* wrap_SoundData.h */; };
+		6B0C7EAE1A95902C000E1D17 /* wrap_GameBoyChip.h in Headers */ = {isa = PBXBuildFile; fileRef = 6B0C7C991A95902C000E1D17 /* wrap_GameBoyChip.h */; };
 		FA0B7EAF1A95902C000E1D17 /* System.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FA0B7C9C1A95902C000E1D17 /* System.cpp */; };
 		FA0B7EB01A95902C000E1D17 /* System.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FA0B7C9C1A95902C000E1D17 /* System.cpp */; };
 		FA0B7EB11A95902C000E1D17 /* System.h in Headers */ = {isa = PBXBuildFile; fileRef = FA0B7C9D1A95902C000E1D17 /* System.h */; };
@@ -1786,13 +1792,17 @@
 		FA0B7C901A95902C000E1D17 /* Sound.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Sound.cpp; sourceTree = "<group>"; };
 		FA0B7C911A95902C000E1D17 /* Sound.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Sound.h; sourceTree = "<group>"; };
 		FA0B7C921A95902C000E1D17 /* SoundData.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = SoundData.cpp; sourceTree = "<group>"; };
+		6B0C7C921A95902C000E1D17 /* GameBoyChip.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = GameBoyChip.cpp; sourceTree = "<group>"; };
 		FA0B7C931A95902C000E1D17 /* SoundData.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SoundData.h; sourceTree = "<group>"; };
+		6B0C7C931A95902C000E1D17 /* GameBoyChip.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GameBoyChip.h; sourceTree = "<group>"; };
 		FA0B7C941A95902C000E1D17 /* wrap_Decoder.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = wrap_Decoder.cpp; sourceTree = "<group>"; };
 		FA0B7C951A95902C000E1D17 /* wrap_Decoder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = wrap_Decoder.h; sourceTree = "<group>"; };
 		FA0B7C961A95902C000E1D17 /* wrap_Sound.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = wrap_Sound.cpp; sourceTree = "<group>"; };
 		FA0B7C971A95902C000E1D17 /* wrap_Sound.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = wrap_Sound.h; sourceTree = "<group>"; };
 		FA0B7C981A95902C000E1D17 /* wrap_SoundData.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = wrap_SoundData.cpp; sourceTree = "<group>"; };
+		6B0C7C981A95902C000E1D17 /* wrap_GameBoyChip.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = wrap_GameBoyChip.cpp; sourceTree = "<group>"; };
 		FA0B7C991A95902C000E1D17 /* wrap_SoundData.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = wrap_SoundData.h; sourceTree = "<group>"; };
+		6B0C7C991A95902C000E1D17 /* wrap_GameBoyChip.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = wrap_GameBoyChip.h; sourceTree = "<group>"; };
 		FA0B7C9C1A95902C000E1D17 /* System.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = System.cpp; sourceTree = "<group>"; };
 		FA0B7C9D1A95902C000E1D17 /* System.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = System.h; sourceTree = "<group>"; };
 		FA0B7C9E1A95902C000E1D17 /* System.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = System.cpp; sourceTree = "<group>"; };
@@ -3319,13 +3329,17 @@
 				FA0B7C901A95902C000E1D17 /* Sound.cpp */,
 				FA0B7C911A95902C000E1D17 /* Sound.h */,
 				FA0B7C921A95902C000E1D17 /* SoundData.cpp */,
+				6B0C7C921A95902C000E1D17 /* GameBoyChip.cpp */,
 				FA0B7C931A95902C000E1D17 /* SoundData.h */,
+				6B0C7C931A95902C000E1D17 /* GameBoyChip.h */,
 				FA0B7C941A95902C000E1D17 /* wrap_Decoder.cpp */,
 				FA0B7C951A95902C000E1D17 /* wrap_Decoder.h */,
 				FA0B7C961A95902C000E1D17 /* wrap_Sound.cpp */,
 				FA0B7C971A95902C000E1D17 /* wrap_Sound.h */,
 				FA0B7C981A95902C000E1D17 /* wrap_SoundData.cpp */,
+				6B0C7C981A95902C000E1D17 /* wrap_GameBoyChip.cpp */,
 				FA0B7C991A95902C000E1D17 /* wrap_SoundData.h */,
+				6B0C7C991A95902C000E1D17 /* wrap_GameBoyChip.h */,
 				FAC734C11B2E021A00AB460A /* wrap_SoundData.lua */,
 			);
 			path = sound;
@@ -4257,6 +4271,7 @@
 				FA0B7D171A95902C000E1D17 /* Font.h in Headers */,
 				FAECA1B41F3164700095D008 /* CompressedSlice.h in Headers */,
 				FA0B7EAE1A95902C000E1D17 /* wrap_SoundData.h in Headers */,
+				6B0C7EAE1A95902C000E1D17 /* wrap_GameBoyChip.h in Headers */,
 				FA0B7CFF1A95902C000E1D17 /* File.h in Headers */,
 				FA0B7AB41A958EA3000E1D17 /* ddsinfo.h in Headers */,
 				FABDA9C62552448300B5C523 /* b2_rope.h in Headers */,
@@ -4314,6 +4329,7 @@
 				FA0B7DCC1A95902C000E1D17 /* Keyboard.h in Headers */,
 				FA620A341AA2F8DB005DB4C2 /* wrap_Quad.h in Headers */,
 				FA0B7EA51A95902C000E1D17 /* SoundData.h in Headers */,
+				6B0C7EA51A95902C000E1D17 /* GameBoyChip.h in Headers */,
 				FADF54271E3DA5BA00012CC0 /* Mesh.h in Headers */,
 				FAF1405E1E20934C00F898D2 /* PoolAlloc.h in Headers */,
 				FA0B79341A958E3B000E1D17 /* Object.h in Headers */,
@@ -4767,6 +4783,7 @@
 				FABDA9D12552448300B5C523 /* b2_draw.cpp in Sources */,
 				FACA06B3293EE5CD001A2557 /* Sensor.cpp in Sources */,
 				FA0B7EA41A95902C000E1D17 /* SoundData.cpp in Sources */,
+				6B0C7EA41A95902C000E1D17 /* GameBoyChip.cpp in Sources */,
 				FAF1406A1E20934C00F898D2 /* glslang_tab.cpp in Sources */,
 				FA8951A31AA2EDF300EC385A /* wrap_Event.cpp in Sources */,
 				FADF540E1E3D7CDD00012CC0 /* wrap_Video.cpp in Sources */,
@@ -5072,6 +5089,7 @@
 				FA4F2C041DE936C600CA37D7 /* buffer.c in Sources */,
 				FA0B7DC81A95902C000E1D17 /* Keyboard.cpp in Sources */,
 				FA0B7EAD1A95902C000E1D17 /* wrap_SoundData.cpp in Sources */,
+				6B0C7EAD1A95902C000E1D17 /* wrap_GameBoyChip.cpp in Sources */,
 				FA0B7E2E1A95902C000E1D17 /* RopeJoint.cpp in Sources */,
 				FABDA9F22552448300B5C523 /* b2_collide_edge.cpp in Sources */,
 				FA0B7CE01A95902C000E1D17 /* Source.cpp in Sources */,
@@ -5204,6 +5222,7 @@
 				FABDA9D02552448300B5C523 /* b2_draw.cpp in Sources */,
 				FAF140A31E20934C00F898D2 /* Scan.cpp in Sources */,
 				FA0B7EA31A95902C000E1D17 /* SoundData.cpp in Sources */,
+				6B0C7EA31A95902C000E1D17 /* GameBoyChip.cpp in Sources */,
 				FA0B79291A958E3B000E1D17 /* Matrix.cpp in Sources */,
 				FA8951A21AA2EDF300EC385A /* wrap_Event.cpp in Sources */,
 				D9DAB92A2961F10000C64820 /* GenericShaper.cpp in Sources */,
@@ -5502,6 +5521,7 @@
 				FA0B7DC71A95902C000E1D17 /* Keyboard.cpp in Sources */,
 				217DFC071D9F6D490055D849 /* udp.c in Sources */,
 				FA0B7EAC1A95902C000E1D17 /* wrap_SoundData.cpp in Sources */,
+				6B0C7EAC1A95902C000E1D17 /* wrap_GameBoyChip.cpp in Sources */,
 				FA0B7E2D1A95902C000E1D17 /* RopeJoint.cpp in Sources */,
 				FA0B7CDF1A95902C000E1D17 /* Source.cpp in Sources */,
 				FA0B7ECE1A95902C000E1D17 /* wrap_LuaThread.cpp in Sources */,

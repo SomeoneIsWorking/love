@@ -1064,12 +1064,16 @@ target_link_libraries(love_sensor INTERFACE
 add_library(love_sound_root STATIC
 	src/modules/sound/Decoder.cpp
 	src/modules/sound/Decoder.h
+	src/modules/sound/GameBoyChip.cpp
+	src/modules/sound/GameBoyChip.h
 	src/modules/sound/Sound.cpp
 	src/modules/sound/Sound.h
 	src/modules/sound/SoundData.cpp
 	src/modules/sound/SoundData.h
 	src/modules/sound/wrap_Decoder.cpp
 	src/modules/sound/wrap_Decoder.h
+	src/modules/sound/wrap_GameBoyChip.cpp
+	src/modules/sound/wrap_GameBoyChip.h
 	src/modules/sound/wrap_Sound.cpp
 	src/modules/sound/wrap_Sound.h
 	src/modules/sound/wrap_SoundData.cpp

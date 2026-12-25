@@ -19,6 +19,7 @@
  **/
 
 #include "wrap_Sound.h"
+#include "wrap_GameBoyChip.h"
 
 #include "filesystem/wrap_Filesystem.h"
 #include "data/DataStream.h"
@@ -115,11 +116,21 @@ int w_newSoundData(lua_State *L)
 	return 1;
 }
 
+int w_newGameBoyChip(lua_State *L)
+{
+	GameBoyChip *t = nullptr;
+	luax_catchexcept(L, [&]() { t = new GameBoyChip(); });
+	luax_pushtype(L, t);
+	t->release();
+	return 1;
+}
+
 // List of functions to wrap.
 static const luaL_Reg functions[] =
 {
 	{ "newDecoder",  w_newDecoder },
 	{ "newSoundData",  w_newSoundData },
+	{ "newGameBoyChip",  w_newGameBoyChip },
 	{ 0, 0 }
 };
 
@@ -127,6 +138,7 @@ static const lua_CFunction types[] =
 {
 	luaopen_sounddata,
 	luaopen_decoder,
+	luaopen_gameboychip,
 	0
 };
 

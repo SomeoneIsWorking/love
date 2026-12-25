@@ -116,3 +116,29 @@ love.test.sound.newSoundData = function(test)
   test:assertObject(love.sound.newSoundData('resources/click.ogg'))
   test:assertObject(love.sound.newSoundData(math.floor((1/32)*44100), 44100, 16, 1))
 end
+
+
+-- love.sound.newGameBoyChip
+-- @NOTE a square tone of known pitch is heard at that pitch, and nothing is
+-- heard before it
+love.test.sound.newGameBoyChip = function(test)
+  local chip = love.sound.newGameBoyChip()
+  test:assertObject(chip)
+  chip:advance()
+  test:assertTrue(chip:isQuiet(), 'check silent at first')
+  -- half duty, full volume, 131072 / (2048 - 1792) = 512 Hz
+  for index, value in ipairs({ 0x00, 0x80, 0xF0, 0x00, 0x87 }) do
+    chip:write(1, index - 1, value)
+  end
+  local rises, count, last = 0, 0, 0
+  for _ = 1, 10 do
+    local data = chip:advance()
+    for index = 0, data:getSampleCount() - 1 do
+      local sample = data:getSample(index)
+      if last <= 0 and sample > 0 then rises = rises + 1 end
+      last, count = sample, count + 1
+    end
+  end
+  test:assertFalse(chip:isQuiet(), 'check tone heard')
+  test:assertRange(rises / count * 32768, 500, 524, 'check tone pitch')
+end
