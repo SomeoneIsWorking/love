@@ -30,6 +30,7 @@
 #include "Vulkan.h"
 
 #include <SDL3/SDL_vulkan.h>
+#include <SDL3/SDL_events.h>
 #include <SDL3/SDL_hints.h>
 #include <SDL3/SDL_init.h>
 
@@ -891,6 +892,14 @@ void Graphics::unSetMode()
 void Graphics::setActive(bool enable)
 {
 	flushBatchedDraws();
+
+#ifdef LOVE_ANDROID
+	// The app comes back with another ANativeWindow; the old surface is of no
+	// use even where the driver doesn't report it as lost.
+	if (enable && !active)
+		swapChainRequestFlags |= SWAP_CHAIN_REQUEST_RECREATE_SURFACE;
+#endif
+
 	active = enable;
 }
 
@@ -3684,6 +3693,21 @@ void Graphics::cleanupSwapChain(bool destroySwapChainObject)
 
 void Graphics::recreateSwapChain()
 {
+#ifdef LOVE_ANDROID
+	// Android takes the window away while the app is in the background, which can
+	// happen in the middle of a frame. Creating a surface without a window crashes
+	// inside the Vulkan loader. SDL posts the pause (see setActive) before the
+	// window goes, and pumping events while paused blocks until the app is back
+	// with a new window.
+	SDL_PumpEvents();
+	while (!active)
+	{
+		if (SDL_HasEvent(SDL_EVENT_QUIT) || SDL_HasEvent(SDL_EVENT_TERMINATING))
+			throw love::Exception("The app was closed while its window was gone.");
+		SDL_PumpEvents();
+	}
+#endif
+
 	vkDeviceWaitIdle(device);
 
 	bool destroySwapChainObject = (swapChainRequestFlags & SWAP_CHAIN_REQUEST_RECREATE_SURFACE) != 0;
