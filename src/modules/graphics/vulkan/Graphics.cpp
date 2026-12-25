@@ -2099,6 +2099,7 @@ void Graphics::createSurface()
 	const void *handle = window->getHandle();
 	if (!SDL_Vulkan_CreateSurface((SDL_Window*)handle, instance, nullptr, &surface))
 		throw love::Exception("Failed to create Vulkan window surface: %s", SDL_GetError());
+	window->applyContentFrameRate();
 }
 
 void Graphics::cleanupSurface()

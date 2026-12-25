@@ -350,6 +350,15 @@ love.test.window.setTitle = function(test)
 end
 
 
+-- love.window.setContentFrameRate
+love.test.window.setContentFrameRate = function(test)
+  love.window.setContentFrameRate(60)
+  test:assertEquals(60, love.window.getContentFrameRate(), 'check rate kept')
+  love.window.setContentFrameRate()
+  test:assertEquals(0, love.window.getContentFrameRate(), 'check rate given up')
+end
+
+
 -- love.window.setVSync
 love.test.window.setVSync = function(test)
   love.window.setVSync(0)

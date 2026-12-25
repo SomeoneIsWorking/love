@@ -82,6 +82,8 @@ public:
 	void setVSync(int vsync) override;
 	int getVSync() const override;
 
+	void applyContentFrameRate() override;
+
 	void setDisplaySleepEnabled(bool enable) override;
 	bool isDisplaySleepEnabled() const override;
 

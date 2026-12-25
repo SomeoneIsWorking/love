@@ -30,6 +30,8 @@
 
 #ifdef LOVE_ANDROID
 #include "common/android.h"
+#include <android/native_window.h>
+#include <dlfcn.h>
 #endif
 
 #ifdef LOVE_IOS
@@ -1129,6 +1131,22 @@ void Window::setVSync(int vsync)
 		void *metallayer = SDL_Metal_GetLayer(metalView);
 		love::macos::setMetalLayerVSync(metallayer, vsync != 0);
 	}
+#endif
+}
+
+void Window::applyContentFrameRate()
+{
+#ifdef LOVE_ANDROID
+	// Android 11 and later.
+	typedef int32_t (*SetFrameRate)(ANativeWindow *window, float frameRate, int8_t compatibility);
+	static SetFrameRate setFrameRate = (SetFrameRate) dlsym(RTLD_DEFAULT, "ANativeWindow_setFrameRate");
+
+	if (window == nullptr || setFrameRate == nullptr)
+		return;
+
+	auto surface = (ANativeWindow *) SDL_GetPointerProperty(SDL_GetWindowProperties(window), SDL_PROP_WINDOW_ANDROID_WINDOW_POINTER, nullptr);
+	if (surface != nullptr)
+		setFrameRate(surface, contentFrameRate, 0);
 #endif
 }
 

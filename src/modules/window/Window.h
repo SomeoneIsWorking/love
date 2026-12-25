@@ -211,6 +211,15 @@ public:
 	virtual void setVSync(int vsync) = 0;
 	virtual int getVSync() const = 0;
 
+	// How many frames per second the program draws, 0 for as many as the
+	// display shows. A display that can choose may run at that rate, which
+	// keeps the frames even and saves power. Only Android has a use for it.
+	void setContentFrameRate(float rate) { contentFrameRate = rate; applyContentFrameRate(); }
+	float getContentFrameRate() const { return contentFrameRate; }
+
+	// Tells the display again, for a surface made anew.
+	virtual void applyContentFrameRate() {}
+
 	virtual void setDisplaySleepEnabled(bool enable) = 0;
 	virtual bool isDisplaySleepEnabled() const = 0;
 
@@ -283,6 +292,8 @@ public:
 protected:
 
 	Window(const char *name);
+
+	float contentFrameRate = 0.0f;
 
 }; // Window
 

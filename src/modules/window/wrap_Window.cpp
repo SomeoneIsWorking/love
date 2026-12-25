@@ -448,6 +448,20 @@ int w_getVSync(lua_State *L)
 	return 1;
 }
 
+int w_setContentFrameRate(lua_State *L)
+{
+	double rate = luaL_optnumber(L, 1, 0.0);
+	luaL_argcheck(L, rate >= 0.0, 1, "expected frames per second");
+	instance()->setContentFrameRate((float) rate);
+	return 0;
+}
+
+int w_getContentFrameRate(lua_State *L)
+{
+	lua_pushnumber(L, instance()->getContentFrameRate());
+	return 1;
+}
+
 int w_setDisplaySleepEnabled(lua_State *L)
 {
 	instance()->setDisplaySleepEnabled(luax_checkboolean(L, 1));
@@ -800,6 +814,8 @@ static const luaL_Reg functions[] =
 	{ "getIcon", w_getIcon },
 	{ "setVSync", w_setVSync },
 	{ "getVSync", w_getVSync },
+	{ "setContentFrameRate", w_setContentFrameRate },
+	{ "getContentFrameRate", w_getContentFrameRate },
 	{ "setDisplaySleepEnabled", w_setDisplaySleepEnabled },
 	{ "isDisplaySleepEnabled", w_isDisplaySleepEnabled },
 	{ "setTitle", w_setTitle },
