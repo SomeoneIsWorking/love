@@ -35,5 +35,13 @@ jit.opt.start("maxmcode=16384")
 -- Somewhat arbitrary value (>= the default).
 jit.opt.start("sizemcode=128")
 
+-- On arm64 every area must lie within the reach of a branch from the first one,
+-- and Android's memory layout seldom has room there for a second area: the
+-- compiler then throws away all it has compiled, many times a second. So the
+-- first area is all there is, and it is large enough.
+if jit.arch == "arm64" and jit.os == "Linux" then
+	jit.opt.start("sizemcode=8192")
+end
+
 -- DO NOT REMOVE THE NEXT LINE. It is used to load this file as a C++ string.
 --)luastring"--"
