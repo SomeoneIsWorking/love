@@ -641,6 +641,23 @@ void Graphics::present(void *screenshotCallbackdata)
 	}
 #endif
 
+#ifdef LOVE_ANDROID
+	// Android calls every frame suboptimal while the screen is turned from its natural
+	// way, because the swap chain leaves the turning to the compositor (preTransform).
+	// A new one would be no different. Building one stalls the GPU, so it is only done
+	// when the surface has another size.
+	if (result == VK_SUBOPTIMAL_KHR)
+	{
+		VkSurfaceCapabilitiesKHR capabilities = {};
+		if (vkGetPhysicalDeviceSurfaceCapabilitiesKHR(physicalDevice, surface, &capabilities) == VK_SUCCESS)
+		{
+			VkExtent2D extent = chooseSwapExtent(capabilities);
+			if (extent.width == swapChainExtent.width && extent.height == swapChainExtent.height)
+				result = VK_SUCCESS;
+		}
+	}
+#endif
+
 	if (result == VK_ERROR_OUT_OF_DATE_KHR || result == VK_SUBOPTIMAL_KHR || result == VK_ERROR_SURFACE_LOST_KHR
 		|| swapChainRequestFlags != SWAP_CHAIN_REQUEST_KEEP)
 	{
