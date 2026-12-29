@@ -23,6 +23,7 @@
 
 #include "theora/Video.h"
 #include "wrap_Video.h"
+#include "wrap_Recorder.h"
 #include "wrap_VideoStream.h"
 
 namespace love
@@ -51,14 +52,37 @@ int w_newVideoStream(lua_State *L)
 	return 1;
 }
 
+int w_newRecorder(lua_State *L)
+{
+	Recorder::Settings settings;
+	if (!lua_isnoneornil(L, 1))
+	{
+		luaL_checktype(L, 1, LUA_TTABLE);
+		settings.seconds = luax_numberflag(L, 1, "seconds", settings.seconds);
+		settings.rate = luax_intflag(L, 1, "rate", settings.rate);
+		settings.quality = luax_intflag(L, 1, "quality", settings.quality);
+		settings.maxBytes = luax_intflag(L, 1, "maxbytes", settings.maxBytes);
+		settings.sampleRate = luax_intflag(L, 1, "samplerate", settings.sampleRate);
+		settings.channels = luax_intflag(L, 1, "channels", settings.channels);
+	}
+
+	Recorder *t = nullptr;
+	luax_catchexcept(L, [&]() { t = new Recorder(settings); });
+	luax_pushtype(L, t);
+	t->release();
+	return 1;
+}
+
 static const lua_CFunction types[] =
 {
+	luaopen_recorder,
 	luaopen_videostream,
 	0
 };
 
 static const luaL_Reg functions[] =
 {
+	{ "newRecorder", w_newRecorder },
 	{ "newVideoStream", w_newVideoStream },
 	{ 0, 0 }
 };

@@ -45,6 +45,11 @@ This distribution contains code from the following projects (full license text b
 	License: MIT/Expat
 	Copyright (C) 2011 by Leaf Corcoran
 
+ - Lucent
+	Website: https://github.com/SomeoneIsWorking/lucent
+	License: MIT/Expat
+	Copyright (c) 2026 Barış Hamil
+
  - LuaJIT
 	Website: http://luajit.org/
 	License: MIT/Expat

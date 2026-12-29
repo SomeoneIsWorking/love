@@ -1243,15 +1243,26 @@ endif()
 #
 
 add_library(love_video_root STATIC
+	src/modules/video/Recorder.cpp
+	src/modules/video/Recorder.h
 	src/modules/video/Video.h
 	src/modules/video/VideoStream.cpp
 	src/modules/video/VideoStream.h
+	src/modules/video/wrap_Recorder.cpp
+	src/modules/video/wrap_Recorder.h
 	src/modules/video/wrap_Video.cpp
 	src/modules/video/wrap_Video.h
 	src/modules/video/wrap_VideoStream.cpp
 	src/modules/video/wrap_VideoStream.h
 )
+# Lucent's headers need C++20.
+if(MSVC)
+	set_source_files_properties(src/modules/video/Recorder.cpp PROPERTIES COMPILE_OPTIONS "/std:c++20")
+else()
+	set_source_files_properties(src/modules/video/Recorder.cpp PROPERTIES COMPILE_OPTIONS "-std=gnu++20")
+endif()
 target_link_libraries(love_video_root PUBLIC
+	love_3p_lucent
 	lovedep::Lua
 	lovedep::Theora
 	lovedep::Ogg
@@ -1903,6 +1914,24 @@ add_library(love_3p_spirv_cross
 #)
 
 #
+# Lucent
+#
+
+add_library(love_3p_lucent
+	src/libraries/lucent/clip.cpp
+	src/libraries/lucent/clip.h
+	src/libraries/lucent/clip_recorder.cpp
+	src/libraries/lucent/clip_recorder.h
+	src/libraries/lucent/jpeg.h
+	src/libraries/lucent/jpeg_decode.cpp
+	src/libraries/lucent/jpeg_encode.cpp
+	src/libraries/lucent/jpeg_tables.h
+	src/libraries/lucent/worker.h
+)
+set_target_properties(love_3p_lucent PROPERTIES CXX_STANDARD 20)
+target_include_directories(love_3p_lucent PUBLIC src/libraries)
+
+#
 # Wuff
 #
 
@@ -2002,6 +2031,7 @@ set(LIBLOVE_LIBRARIES
 	love_3p_lodepng
 	love_3p_luasocket
 	love_3p_lua53
+	love_3p_lucent
 	love_3p_luahttps
 	love_3p_lz4
 	love_3p_noise1234

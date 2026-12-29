@@ -758,6 +758,20 @@
 		FA27B3AA1B498151008A9DCE /* VideoStream.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FA27B3941B498151008A9DCE /* VideoStream.cpp */; };
 		FA27B3AB1B498151008A9DCE /* VideoStream.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FA27B3941B498151008A9DCE /* VideoStream.cpp */; };
 		FA27B3AC1B498151008A9DCE /* VideoStream.h in Headers */ = {isa = PBXBuildFile; fileRef = FA27B3951B498151008A9DCE /* VideoStream.h */; };
+		6B0D7E001A95902C000E1D17 /* Recorder.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D7C001A95902C000E1D17 /* Recorder.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20"; }; };
+		6B0D7F001A95902C000E1D17 /* Recorder.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D7C001A95902C000E1D17 /* Recorder.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20"; }; };
+		6B0D7E011A95902C000E1D17 /* wrap_Recorder.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D7C011A95902C000E1D17 /* wrap_Recorder.cpp */; };
+		6B0D7F011A95902C000E1D17 /* wrap_Recorder.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D7C011A95902C000E1D17 /* wrap_Recorder.cpp */; };
+		6B0D7E021A95902C000E1D17 /* clip.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D7C021A95902C000E1D17 /* clip.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20"; }; };
+		6B0D7F021A95902C000E1D17 /* clip.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D7C021A95902C000E1D17 /* clip.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20"; }; };
+		6B0D7E031A95902C000E1D17 /* clip_recorder.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D7C031A95902C000E1D17 /* clip_recorder.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20"; }; };
+		6B0D7F031A95902C000E1D17 /* clip_recorder.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D7C031A95902C000E1D17 /* clip_recorder.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20"; }; };
+		6B0D7E041A95902C000E1D17 /* jpeg_decode.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D7C041A95902C000E1D17 /* jpeg_decode.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20"; }; };
+		6B0D7F041A95902C000E1D17 /* jpeg_decode.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D7C041A95902C000E1D17 /* jpeg_decode.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20"; }; };
+		6B0D7E051A95902C000E1D17 /* jpeg_encode.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D7C051A95902C000E1D17 /* jpeg_encode.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20"; }; };
+		6B0D7F051A95902C000E1D17 /* jpeg_encode.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D7C051A95902C000E1D17 /* jpeg_encode.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20"; }; };
+		6B0D7D801A95902C000E1D17 /* Recorder.h in Headers */ = {isa = PBXBuildFile; fileRef = 6B0D7D001A95902C000E1D17 /* Recorder.h */; };
+		6B0D7D811A95902C000E1D17 /* wrap_Recorder.h in Headers */ = {isa = PBXBuildFile; fileRef = 6B0D7D011A95902C000E1D17 /* wrap_Recorder.h */; };
 		FA27B3B31B498151008A9DCE /* wrap_Video.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FA27B39B1B498151008A9DCE /* wrap_Video.cpp */; };
 		FA27B3B41B498151008A9DCE /* wrap_Video.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FA27B39B1B498151008A9DCE /* wrap_Video.cpp */; };
 		FA27B3B51B498151008A9DCE /* wrap_Video.h in Headers */ = {isa = PBXBuildFile; fileRef = FA27B39C1B498151008A9DCE /* wrap_Video.h */; };
@@ -1919,6 +1933,14 @@
 		FA27B3931B498151008A9DCE /* Video.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Video.h; sourceTree = "<group>"; };
 		FA27B3941B498151008A9DCE /* VideoStream.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = VideoStream.cpp; sourceTree = "<group>"; };
 		FA27B3951B498151008A9DCE /* VideoStream.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = VideoStream.h; sourceTree = "<group>"; };
+		6B0D7C001A95902C000E1D17 /* Recorder.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Recorder.cpp; sourceTree = "<group>"; };
+		6B0D7C011A95902C000E1D17 /* wrap_Recorder.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = wrap_Recorder.cpp; sourceTree = "<group>"; };
+		6B0D7C021A95902C000E1D17 /* clip.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = clip.cpp; path = "../../libraries/lucent/clip.cpp"; sourceTree = "<group>"; };
+		6B0D7C031A95902C000E1D17 /* clip_recorder.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = clip_recorder.cpp; path = "../../libraries/lucent/clip_recorder.cpp"; sourceTree = "<group>"; };
+		6B0D7C041A95902C000E1D17 /* jpeg_decode.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = jpeg_decode.cpp; path = "../../libraries/lucent/jpeg_decode.cpp"; sourceTree = "<group>"; };
+		6B0D7C051A95902C000E1D17 /* jpeg_encode.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = jpeg_encode.cpp; path = "../../libraries/lucent/jpeg_encode.cpp"; sourceTree = "<group>"; };
+		6B0D7D001A95902C000E1D17 /* Recorder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Recorder.h; sourceTree = "<group>"; };
+		6B0D7D011A95902C000E1D17 /* wrap_Recorder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = wrap_Recorder.h; sourceTree = "<group>"; };
 		FA27B39B1B498151008A9DCE /* wrap_Video.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = wrap_Video.cpp; sourceTree = "<group>"; };
 		FA27B39C1B498151008A9DCE /* wrap_Video.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = wrap_Video.h; sourceTree = "<group>"; };
 		FA27B3B91B4985BF008A9DCE /* wrap_VideoStream.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = wrap_VideoStream.cpp; sourceTree = "<group>"; };
@@ -3586,6 +3608,14 @@
 				FA27B3931B498151008A9DCE /* Video.h */,
 				FA27B3941B498151008A9DCE /* VideoStream.cpp */,
 				FA27B3951B498151008A9DCE /* VideoStream.h */,
+				6B0D7C001A95902C000E1D17 /* Recorder.cpp */,
+				6B0D7C011A95902C000E1D17 /* wrap_Recorder.cpp */,
+				6B0D7C021A95902C000E1D17 /* clip.cpp */,
+				6B0D7C031A95902C000E1D17 /* clip_recorder.cpp */,
+				6B0D7C041A95902C000E1D17 /* jpeg_decode.cpp */,
+				6B0D7C051A95902C000E1D17 /* jpeg_encode.cpp */,
+				6B0D7D001A95902C000E1D17 /* Recorder.h */,
+				6B0D7D011A95902C000E1D17 /* wrap_Recorder.h */,
 				FA27B39B1B498151008A9DCE /* wrap_Video.cpp */,
 				FA27B39C1B498151008A9DCE /* wrap_Video.h */,
 				FA27B3B91B4985BF008A9DCE /* wrap_VideoStream.cpp */,
@@ -4568,6 +4598,8 @@
 				FA0B7D3B1A95902C000E1D17 /* Graphics.h in Headers */,
 				FA0B7E6E1A95902C000E1D17 /* wrap_RevoluteJoint.h in Headers */,
 				FA27B3AC1B498151008A9DCE /* VideoStream.h in Headers */,
+				6B0D7D801A95902C000E1D17 /* Recorder.h in Headers */,
+				6B0D7D811A95902C000E1D17 /* wrap_Recorder.h in Headers */,
 				FA0B7AC71A958EA3000E1D17 /* unix.h in Headers */,
 				FA0B7E8D1A95902C000E1D17 /* FLACDecoder.h in Headers */,
 				217DFC001D9F6D490055D849 /* socket.lua.h in Headers */,
@@ -4945,6 +4977,12 @@
 				FA0B7DA01A95902C000E1D17 /* KTXHandler.cpp in Sources */,
 				FA0B7CEC1A95902C000E1D17 /* Event.cpp in Sources */,
 				FA27B3AB1B498151008A9DCE /* VideoStream.cpp in Sources */,
+				6B0D7F001A95902C000E1D17 /* Recorder.cpp in Sources */,
+				6B0D7F011A95902C000E1D17 /* wrap_Recorder.cpp in Sources */,
+				6B0D7F021A95902C000E1D17 /* clip.cpp in Sources */,
+				6B0D7F031A95902C000E1D17 /* clip_recorder.cpp in Sources */,
+				6B0D7F041A95902C000E1D17 /* jpeg_decode.cpp in Sources */,
+				6B0D7F051A95902C000E1D17 /* jpeg_encode.cpp in Sources */,
 				FA94728227A6EE1B00817677 /* HTTPS.cpp in Sources */,
 				FA0B7E581A95902C000E1D17 /* wrap_Joint.cpp in Sources */,
 				FAECA1B51F31648A0095D008 /* FormatHandler.cpp in Sources */,
@@ -5395,6 +5433,12 @@
 				FA0B7CEB1A95902C000E1D17 /* Event.cpp in Sources */,
 				FA1557C31CE90BD200AFF582 /* EXRHandler.cpp in Sources */,
 				FA27B3AA1B498151008A9DCE /* VideoStream.cpp in Sources */,
+				6B0D7E001A95902C000E1D17 /* Recorder.cpp in Sources */,
+				6B0D7E011A95902C000E1D17 /* wrap_Recorder.cpp in Sources */,
+				6B0D7E021A95902C000E1D17 /* clip.cpp in Sources */,
+				6B0D7E031A95902C000E1D17 /* clip_recorder.cpp in Sources */,
+				6B0D7E041A95902C000E1D17 /* jpeg_decode.cpp in Sources */,
+				6B0D7E051A95902C000E1D17 /* jpeg_encode.cpp in Sources */,
 				FA0B7E571A95902C000E1D17 /* wrap_Joint.cpp in Sources */,
 				FA0B7E301A95902C000E1D17 /* Shape.cpp in Sources */,
 				FA93C4541F315B960087CCD4 /* FormatHandler.cpp in Sources */,
