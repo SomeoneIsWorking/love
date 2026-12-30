@@ -1964,6 +1964,12 @@ target_include_directories(love_3p_lucent PUBLIC src/libraries)
 # Its log lines are put together by the copy of fmt: the releases' oldest compilers and systems have no std::format.
 target_compile_definitions(love_3p_lucent PUBLIC FMT_HEADER_ONLY=1 LUCENT_DISABLE_STD_FORMAT=1 LUCENT_USE_FMT=1)
 target_link_libraries(love_3p_lucent PUBLIC lovedep::Zlib)
+if(MSVC)
+	target_compile_options(love_3p_lucent PRIVATE /utf-8)
+endif()
+if(ANDROID)
+	target_link_libraries(love_3p_lucent PUBLIC log)
+endif()
 
 #
 # self-update
@@ -2015,6 +2021,9 @@ else()
 	)
 endif()
 set_target_properties(love_3p_self_update PROPERTIES CXX_STANDARD 20)
+if(MSVC)
+	target_compile_options(love_3p_self_update PRIVATE /utf-8)
+endif()
 target_link_libraries(love_3p_self_update PUBLIC love_3p_lucent PRIVATE ${CMAKE_DL_LIBS})
 
 #
