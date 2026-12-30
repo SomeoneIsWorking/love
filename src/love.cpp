@@ -22,6 +22,7 @@
 #include "common/runtime.h"
 #include "common/Variant.h"
 #include "modules/love/love.h"
+#include "modules/system/Update.h"
 
 #include <SDL3/SDL.h>
 
@@ -313,6 +314,9 @@ int main(int argc, char **argv)
 	}
 
 	int retval = 0;
+	if (love_update_startup(argc, argv, &retval))
+		return retval;
+
 	DoneAction done = DONE_QUIT;
 	love::Variant restartvalue;
 
@@ -332,7 +336,7 @@ int main(int argc, char **argv)
 	SDL_Quit();
 #endif
 
-	return retval;
+	return love_update_finish(retval);
 }
 
 #endif // LOVE_BUILD_EXE

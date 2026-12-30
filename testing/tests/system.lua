@@ -95,3 +95,13 @@ end
 love.test.system.vibrate = function(test)
   test:skipTest('cant test this worked')
 end
+
+
+-- love.system.getUpdate
+-- the test game is no package with an update.txt, so there is nothing to renew
+love.test.system.getUpdate = function(test)
+  test:assertEquals(nil, love.system.getUpdate(), 'check no update without a package')
+  love.system.checkForUpdate(love.filesystem.getSaveDirectory(), true)
+  love.system.prepareUpdate()
+  test:assertEquals(nil, love.system.getUpdate(), 'check still none')
+end

@@ -758,6 +758,30 @@
 		FA27B3AA1B498151008A9DCE /* VideoStream.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FA27B3941B498151008A9DCE /* VideoStream.cpp */; };
 		FA27B3AB1B498151008A9DCE /* VideoStream.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FA27B3941B498151008A9DCE /* VideoStream.cpp */; };
 		FA27B3AC1B498151008A9DCE /* VideoStream.h in Headers */ = {isa = PBXBuildFile; fileRef = FA27B3951B498151008A9DCE /* VideoStream.h */; };
+		6B0D8E001A95902C000E1D17 /* Update.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C001A95902C000E1D17 /* Update.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8F001A95902C000E1D17 /* Update.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C001A95902C000E1D17 /* Update.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E011A95902C000E1D17 /* log.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C011A95902C000E1D17 /* log.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E021A95902C000E1D17 /* config.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C021A95902C000E1D17 /* config.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E031A95902C000E1D17 /* text.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C031A95902C000E1D17 /* text.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E041A95902C000E1D17 /* json.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C041A95902C000E1D17 /* json.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E051A95902C000E1D17 /* version.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C051A95902C000E1D17 /* version.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E061A95902C000E1D17 /* content.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C061A95902C000E1D17 /* content.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E071A95902C000E1D17 /* url.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C071A95902C000E1D17 /* url.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E081A95902C000E1D17 /* zip.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C081A95902C000E1D17 /* zip.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E091A95902C000E1D17 /* zip_directory.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C091A95902C000E1D17 /* zip_directory.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E0A1A95902C000E1D17 /* zip_entry.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C0A1A95902C000E1D17 /* zip_entry.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E0B1A95902C000E1D17 /* zip_reader.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C0B1A95902C000E1D17 /* zip_reader.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E0C1A95902C000E1D17 /* install_macos.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C0C1A95902C000E1D17 /* install_macos.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E0D1A95902C000E1D17 /* install_posix.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C0D1A95902C000E1D17 /* install_posix.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E0E1A95902C000E1D17 /* record.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C0E1A95902C000E1D17 /* record.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E0F1A95902C000E1D17 /* release.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C0F1A95902C000E1D17 /* release.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E101A95902C000E1D17 /* signature.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C101A95902C000E1D17 /* signature.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E111A95902C000E1D17 /* startup.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C111A95902C000E1D17 /* startup.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E121A95902C000E1D17 /* transport.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C121A95902C000E1D17 /* transport.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E131A95902C000E1D17 /* transport_curl.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C131A95902C000E1D17 /* transport_curl.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E141A95902C000E1D17 /* updater.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C141A95902C000E1D17 /* updater.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20 -DFMT_HEADER_ONLY=1 -DLUCENT_DISABLE_STD_FORMAT=1 -DLUCENT_USE_FMT=1"; }; };
+		6B0D8E151A95902C000E1D17 /* monocypher.c in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C151A95902C000E1D17 /* monocypher.c */; };
+		6B0D8E161A95902C000E1D17 /* monocypher-ed25519.c in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D8C161A95902C000E1D17 /* monocypher-ed25519.c */; };
 		6B0D7E001A95902C000E1D17 /* Recorder.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D7C001A95902C000E1D17 /* Recorder.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20"; }; };
 		6B0D7F001A95902C000E1D17 /* Recorder.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D7C001A95902C000E1D17 /* Recorder.cpp */; settings = {COMPILER_FLAGS = "-std=gnu++20"; }; };
 		6B0D7E011A95902C000E1D17 /* wrap_Recorder.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6B0D7C011A95902C000E1D17 /* wrap_Recorder.cpp */; };
@@ -1933,6 +1957,29 @@
 		FA27B3931B498151008A9DCE /* Video.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Video.h; sourceTree = "<group>"; };
 		FA27B3941B498151008A9DCE /* VideoStream.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = VideoStream.cpp; sourceTree = "<group>"; };
 		FA27B3951B498151008A9DCE /* VideoStream.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = VideoStream.h; sourceTree = "<group>"; };
+		6B0D8C001A95902C000E1D17 /* Update.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Update.cpp; sourceTree = "<group>"; };
+		6B0D8C011A95902C000E1D17 /* log.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "log.cpp"; path = "../../libraries/lucent/log.cpp"; sourceTree = "<group>"; };
+		6B0D8C021A95902C000E1D17 /* config.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "config.cpp"; path = "../../libraries/lucent/config.cpp"; sourceTree = "<group>"; };
+		6B0D8C031A95902C000E1D17 /* text.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "text.cpp"; path = "../../libraries/lucent/text.cpp"; sourceTree = "<group>"; };
+		6B0D8C041A95902C000E1D17 /* json.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "json.cpp"; path = "../../libraries/lucent/json.cpp"; sourceTree = "<group>"; };
+		6B0D8C051A95902C000E1D17 /* version.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "version.cpp"; path = "../../libraries/lucent/version.cpp"; sourceTree = "<group>"; };
+		6B0D8C061A95902C000E1D17 /* content.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "content.cpp"; path = "../../libraries/lucent/content.cpp"; sourceTree = "<group>"; };
+		6B0D8C071A95902C000E1D17 /* url.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "url.cpp"; path = "../../libraries/lucent/url.cpp"; sourceTree = "<group>"; };
+		6B0D8C081A95902C000E1D17 /* zip.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "zip.cpp"; path = "../../libraries/lucent/zip.cpp"; sourceTree = "<group>"; };
+		6B0D8C091A95902C000E1D17 /* zip_directory.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "zip_directory.cpp"; path = "../../libraries/lucent/zip_directory.cpp"; sourceTree = "<group>"; };
+		6B0D8C0A1A95902C000E1D17 /* zip_entry.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "zip_entry.cpp"; path = "../../libraries/lucent/zip_entry.cpp"; sourceTree = "<group>"; };
+		6B0D8C0B1A95902C000E1D17 /* zip_reader.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "zip_reader.cpp"; path = "../../libraries/lucent/zip_reader.cpp"; sourceTree = "<group>"; };
+		6B0D8C0C1A95902C000E1D17 /* install_macos.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "install_macos.cpp"; path = "../../libraries/self_update/install_macos.cpp"; sourceTree = "<group>"; };
+		6B0D8C0D1A95902C000E1D17 /* install_posix.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "install_posix.cpp"; path = "../../libraries/self_update/install_posix.cpp"; sourceTree = "<group>"; };
+		6B0D8C0E1A95902C000E1D17 /* record.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "record.cpp"; path = "../../libraries/self_update/record.cpp"; sourceTree = "<group>"; };
+		6B0D8C0F1A95902C000E1D17 /* release.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "release.cpp"; path = "../../libraries/self_update/release.cpp"; sourceTree = "<group>"; };
+		6B0D8C101A95902C000E1D17 /* signature.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "signature.cpp"; path = "../../libraries/self_update/signature.cpp"; sourceTree = "<group>"; };
+		6B0D8C111A95902C000E1D17 /* startup.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "startup.cpp"; path = "../../libraries/self_update/startup.cpp"; sourceTree = "<group>"; };
+		6B0D8C121A95902C000E1D17 /* transport.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "transport.cpp"; path = "../../libraries/self_update/transport.cpp"; sourceTree = "<group>"; };
+		6B0D8C131A95902C000E1D17 /* transport_curl.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "transport_curl.cpp"; path = "../../libraries/self_update/transport_curl.cpp"; sourceTree = "<group>"; };
+		6B0D8C141A95902C000E1D17 /* updater.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = "updater.cpp"; path = "../../libraries/self_update/updater.cpp"; sourceTree = "<group>"; };
+		6B0D8C151A95902C000E1D17 /* monocypher.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = "monocypher.c"; path = "../../libraries/self_update/monocypher.c"; sourceTree = "<group>"; };
+		6B0D8C161A95902C000E1D17 /* monocypher-ed25519.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = "monocypher-ed25519.c"; path = "../../libraries/self_update/monocypher-ed25519.c"; sourceTree = "<group>"; };
 		6B0D7C001A95902C000E1D17 /* Recorder.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Recorder.cpp; sourceTree = "<group>"; };
 		6B0D7C011A95902C000E1D17 /* wrap_Recorder.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = wrap_Recorder.cpp; sourceTree = "<group>"; };
 		6B0D7C021A95902C000E1D17 /* clip.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = clip.cpp; path = "../../libraries/lucent/clip.cpp"; sourceTree = "<group>"; };
@@ -3394,6 +3441,29 @@
 				FA0B7C9B1A95902C000E1D17 /* sdl */,
 				FA0B7C9E1A95902C000E1D17 /* System.cpp */,
 				FA0B7C9F1A95902C000E1D17 /* System.h */,
+				6B0D8C001A95902C000E1D17 /* Update.cpp */,
+				6B0D8C011A95902C000E1D17 /* log.cpp */,
+				6B0D8C021A95902C000E1D17 /* config.cpp */,
+				6B0D8C031A95902C000E1D17 /* text.cpp */,
+				6B0D8C041A95902C000E1D17 /* json.cpp */,
+				6B0D8C051A95902C000E1D17 /* version.cpp */,
+				6B0D8C061A95902C000E1D17 /* content.cpp */,
+				6B0D8C071A95902C000E1D17 /* url.cpp */,
+				6B0D8C081A95902C000E1D17 /* zip.cpp */,
+				6B0D8C091A95902C000E1D17 /* zip_directory.cpp */,
+				6B0D8C0A1A95902C000E1D17 /* zip_entry.cpp */,
+				6B0D8C0B1A95902C000E1D17 /* zip_reader.cpp */,
+				6B0D8C0C1A95902C000E1D17 /* install_macos.cpp */,
+				6B0D8C0D1A95902C000E1D17 /* install_posix.cpp */,
+				6B0D8C0E1A95902C000E1D17 /* record.cpp */,
+				6B0D8C0F1A95902C000E1D17 /* release.cpp */,
+				6B0D8C101A95902C000E1D17 /* signature.cpp */,
+				6B0D8C111A95902C000E1D17 /* startup.cpp */,
+				6B0D8C121A95902C000E1D17 /* transport.cpp */,
+				6B0D8C131A95902C000E1D17 /* transport_curl.cpp */,
+				6B0D8C141A95902C000E1D17 /* updater.cpp */,
+				6B0D8C151A95902C000E1D17 /* monocypher.c */,
+				6B0D8C161A95902C000E1D17 /* monocypher-ed25519.c */,
 				FA0B7CA01A95902C000E1D17 /* wrap_System.cpp */,
 				FA0B7CA11A95902C000E1D17 /* wrap_System.h */,
 			);
@@ -4977,6 +5047,7 @@
 				FA0B7DA01A95902C000E1D17 /* KTXHandler.cpp in Sources */,
 				FA0B7CEC1A95902C000E1D17 /* Event.cpp in Sources */,
 				FA27B3AB1B498151008A9DCE /* VideoStream.cpp in Sources */,
+				6B0D8F001A95902C000E1D17 /* Update.cpp in Sources */,
 				6B0D7F001A95902C000E1D17 /* Recorder.cpp in Sources */,
 				6B0D7F011A95902C000E1D17 /* wrap_Recorder.cpp in Sources */,
 				6B0D7F021A95902C000E1D17 /* clip.cpp in Sources */,
@@ -5433,6 +5504,29 @@
 				FA0B7CEB1A95902C000E1D17 /* Event.cpp in Sources */,
 				FA1557C31CE90BD200AFF582 /* EXRHandler.cpp in Sources */,
 				FA27B3AA1B498151008A9DCE /* VideoStream.cpp in Sources */,
+				6B0D8E001A95902C000E1D17 /* Update.cpp in Sources */,
+				6B0D8E011A95902C000E1D17 /* log.cpp in Sources */,
+				6B0D8E021A95902C000E1D17 /* config.cpp in Sources */,
+				6B0D8E031A95902C000E1D17 /* text.cpp in Sources */,
+				6B0D8E041A95902C000E1D17 /* json.cpp in Sources */,
+				6B0D8E051A95902C000E1D17 /* version.cpp in Sources */,
+				6B0D8E061A95902C000E1D17 /* content.cpp in Sources */,
+				6B0D8E071A95902C000E1D17 /* url.cpp in Sources */,
+				6B0D8E081A95902C000E1D17 /* zip.cpp in Sources */,
+				6B0D8E091A95902C000E1D17 /* zip_directory.cpp in Sources */,
+				6B0D8E0A1A95902C000E1D17 /* zip_entry.cpp in Sources */,
+				6B0D8E0B1A95902C000E1D17 /* zip_reader.cpp in Sources */,
+				6B0D8E0C1A95902C000E1D17 /* install_macos.cpp in Sources */,
+				6B0D8E0D1A95902C000E1D17 /* install_posix.cpp in Sources */,
+				6B0D8E0E1A95902C000E1D17 /* record.cpp in Sources */,
+				6B0D8E0F1A95902C000E1D17 /* release.cpp in Sources */,
+				6B0D8E101A95902C000E1D17 /* signature.cpp in Sources */,
+				6B0D8E111A95902C000E1D17 /* startup.cpp in Sources */,
+				6B0D8E121A95902C000E1D17 /* transport.cpp in Sources */,
+				6B0D8E131A95902C000E1D17 /* transport_curl.cpp in Sources */,
+				6B0D8E141A95902C000E1D17 /* updater.cpp in Sources */,
+				6B0D8E151A95902C000E1D17 /* monocypher.c in Sources */,
+				6B0D8E161A95902C000E1D17 /* monocypher-ed25519.c in Sources */,
 				6B0D7E001A95902C000E1D17 /* Recorder.cpp in Sources */,
 				6B0D7E011A95902C000E1D17 /* wrap_Recorder.cpp in Sources */,
 				6B0D7E021A95902C000E1D17 /* clip.cpp in Sources */,

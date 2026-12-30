@@ -1117,10 +1117,19 @@ target_link_libraries(love_sound INTERFACE
 add_library(love_system_root STATIC
 	src/modules/system/System.cpp
 	src/modules/system/System.h
+	src/modules/system/Update.cpp
+	src/modules/system/Update.h
 	src/modules/system/wrap_System.cpp
 	src/modules/system/wrap_System.h
 )
+# The self-update library's header needs C++20.
+if(MSVC)
+	set_source_files_properties(src/modules/system/Update.cpp PROPERTIES COMPILE_OPTIONS "/std:c++20")
+else()
+	set_source_files_properties(src/modules/system/Update.cpp PROPERTIES COMPILE_OPTIONS "-std=gnu++20")
+endif()
 target_link_libraries(love_system_root PUBLIC
+	love_3p_self_update
 	lovedep::Lua
 	lovedep::SDL
 )
@@ -1922,14 +1931,91 @@ add_library(love_3p_lucent
 	src/libraries/lucent/clip.h
 	src/libraries/lucent/clip_recorder.cpp
 	src/libraries/lucent/clip_recorder.h
+	src/libraries/lucent/config.cpp
+	src/libraries/lucent/config.h
+	src/libraries/lucent/content.cpp
+	src/libraries/lucent/content.h
 	src/libraries/lucent/jpeg.h
 	src/libraries/lucent/jpeg_decode.cpp
 	src/libraries/lucent/jpeg_encode.cpp
 	src/libraries/lucent/jpeg_tables.h
+	src/libraries/lucent/json.cpp
+	src/libraries/lucent/json.h
+	src/libraries/lucent/log.cpp
+	src/libraries/lucent/log.h
+	src/libraries/lucent/text.cpp
+	src/libraries/lucent/text.h
+	src/libraries/lucent/url.cpp
+	src/libraries/lucent/url.h
+	src/libraries/lucent/version.cpp
+	src/libraries/lucent/version.h
 	src/libraries/lucent/worker.h
+	src/libraries/lucent/zip.cpp
+	src/libraries/lucent/zip.h
+	src/libraries/lucent/zip_directory.cpp
+	src/libraries/lucent/zip_directory.h
+	src/libraries/lucent/zip_entry.cpp
+	src/libraries/lucent/zip_entry.h
+	src/libraries/lucent/zip_reader.cpp
+	src/libraries/lucent/zip_reader.h
 )
 set_target_properties(love_3p_lucent PROPERTIES CXX_STANDARD 20)
 target_include_directories(love_3p_lucent PUBLIC src/libraries)
+# Its log lines are put together by the copy of fmt: the releases' oldest compilers and systems have no std::format.
+target_compile_definitions(love_3p_lucent PUBLIC FMT_HEADER_ONLY=1 LUCENT_DISABLE_STD_FORMAT=1 LUCENT_USE_FMT=1)
+target_link_libraries(love_3p_lucent PUBLIC lovedep::Zlib)
+
+#
+# self-update
+#
+
+add_library(love_3p_self_update
+	src/libraries/self_update/install.h
+	src/libraries/self_update/monocypher.c
+	src/libraries/self_update/monocypher.h
+	src/libraries/self_update/monocypher-ed25519.c
+	src/libraries/self_update/monocypher-ed25519.h
+	src/libraries/self_update/process_state.h
+	src/libraries/self_update/record.cpp
+	src/libraries/self_update/record.h
+	src/libraries/self_update/release.cpp
+	src/libraries/self_update/release.h
+	src/libraries/self_update/self_update.h
+	src/libraries/self_update/signature.cpp
+	src/libraries/self_update/signature.h
+	src/libraries/self_update/startup.cpp
+	src/libraries/self_update/transport.cpp
+	src/libraries/self_update/transport.h
+	src/libraries/self_update/updater.cpp
+)
+if(WIN32)
+	target_sources(love_3p_self_update PRIVATE
+		src/libraries/self_update/install_windows.cpp
+		src/libraries/self_update/transport_winhttp.cpp
+	)
+	target_link_libraries(love_3p_self_update PRIVATE winhttp)
+	target_compile_definitions(love_3p_self_update PRIVATE UNICODE WIN32_LEAN_AND_MEAN NOMINMAX)
+elseif(ANDROID)
+	target_sources(love_3p_self_update PRIVATE
+		src/libraries/self_update/android_java.cpp
+		src/libraries/self_update/install_android.cpp
+		src/libraries/self_update/transport_android.cpp
+	)
+elseif(APPLE)
+	target_sources(love_3p_self_update PRIVATE
+		src/libraries/self_update/install_macos.cpp
+		src/libraries/self_update/install_posix.cpp
+		src/libraries/self_update/transport_curl.cpp
+	)
+else()
+	target_sources(love_3p_self_update PRIVATE
+		src/libraries/self_update/install_linux.cpp
+		src/libraries/self_update/install_posix.cpp
+		src/libraries/self_update/transport_curl.cpp
+	)
+endif()
+set_target_properties(love_3p_self_update PROPERTIES CXX_STANDARD 20)
+target_link_libraries(love_3p_self_update PUBLIC love_3p_lucent PRIVATE ${CMAKE_DL_LIBS})
 
 #
 # Wuff

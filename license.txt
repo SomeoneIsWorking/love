@@ -13,6 +13,11 @@ This distribution contains code from the following projects (full license text b
 	License: MIT/Expat
 	Copyright (c) 2002-2016 Lee Salzman
 
+ - fmt
+	Website: https://fmt.dev/
+	License: MIT/Expat
+	Copyright (c) 2012 - present, Victor Zverovich and {fmt} contributors
+
  - FreeType
 	Website: https://freetype.org/
 	License: FreeType License
@@ -59,6 +64,18 @@ This distribution contains code from the following projects (full license text b
 	Website: https://www.lua.org/
 	License: MIT/Expat
 	Copyright (C) 1994-2015 Lua.org, PUC-Rio, 2015 LOVE Development Team.
+
+ - Monocypher
+	Website: https://monocypher.org/
+	License: 2-Clause BSD or CC0 1.0
+	Copyright (c) 2017-2023, Loup Vaillant
+	Copyright (c) 2017-2019, Michael Savage
+	Copyright (c) 2017-2023, Fabio Scotoni
+
+ - self-update
+	Website: https://github.com/SomeoneIsWorking/self-update
+	License: MIT/Expat
+	Copyright (c) 2026 Barış Hamil
 
  - LuaSocket
 	Website: http://w3.impa.br/~diego/software/luasocket/home.html

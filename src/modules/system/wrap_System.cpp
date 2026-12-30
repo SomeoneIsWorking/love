@@ -20,6 +20,7 @@
 
 // LOVE
 #include "wrap_System.h"
+#include "Update.h"
 #include "sdl/System.h"
 
 namespace love
@@ -123,6 +124,56 @@ int w_getPreferredLocales(lua_State* L)
 	return 1;
 }
 
+int w_getUpdate(lua_State *L)
+{
+	UpdateState state;
+	if (!getUpdateState(state))
+		return 0;
+
+	lua_createtable(L, 0, 8);
+	const std::pair<const char *, const std::string *> texts[] =
+	{
+		{ "version", &state.version }, { "newest", &state.newest }, { "notes", &state.notes }, { "error", &state.error },
+		{ "refusal", &state.refusal }, { "returned_from", &state.returnedFrom },
+	};
+	for (const auto &text : texts)
+	{
+		if (text.second->empty())
+			continue;
+		luax_pushstring(L, *text.second);
+		lua_setfield(L, -2, text.first);
+	}
+	lua_pushstring(L, state.step);
+	lua_setfield(L, -2, "step");
+	lua_pushnumber(L, state.fraction);
+	lua_setfield(L, -2, "fraction");
+	return 1;
+}
+
+int w_checkForUpdate(lua_State *L)
+{
+	checkForUpdate(luax_checkstring(L, 1), luax_optboolean(L, 2, false));
+	return 0;
+}
+
+int w_prepareUpdate(lua_State *)
+{
+	prepareUpdate();
+	return 0;
+}
+
+int w_restartForUpdate(lua_State *)
+{
+	restartForUpdate();
+	return 0;
+}
+
+int w_confirmStarted(lua_State *)
+{
+	confirmStarted();
+	return 0;
+}
+
 static const luaL_Reg functions[] =
 {
 	{ "getOS", w_getOS },
@@ -135,6 +186,11 @@ static const luaL_Reg functions[] =
 	{ "vibrate", w_vibrate },
 	{ "hasBackgroundMusic", w_hasBackgroundMusic },
 	{ "getPreferredLocales", w_getPreferredLocales },
+	{ "getUpdate", w_getUpdate },
+	{ "checkForUpdate", w_checkForUpdate },
+	{ "prepareUpdate", w_prepareUpdate },
+	{ "restartForUpdate", w_restartForUpdate },
+	{ "confirmStarted", w_confirmStarted },
 	{ 0, 0 }
 };
 
