@@ -491,6 +491,12 @@ int w_getAppdataDirectory(lua_State *L)
 	return 1;
 }
 
+int w_setAppdataDirectory(lua_State *L)
+{
+	instance()->setAppdataDirectory(luax_checkstring(L, 1));
+	return 0;
+}
+
 int w_getSaveDirectory(lua_State *L)
 {
 	luax_pushstring(L, instance()->getSaveDirectory());
@@ -1072,6 +1078,7 @@ static const luaL_Reg functions[] =
 	{ "getWorkingDirectory", w_getWorkingDirectory },
 	{ "getUserDirectory", w_getUserDirectory },
 	{ "getAppdataDirectory", w_getAppdataDirectory },
+	{ "setAppdataDirectory", w_setAppdataDirectory },
 	{ "getSaveDirectory", w_getSaveDirectory },
 	{ "getSourceBaseDirectory", w_getSourceBaseDirectory },
 	{ "getRealDirectory", w_getRealDirectory },

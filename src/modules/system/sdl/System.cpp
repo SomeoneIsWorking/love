@@ -27,6 +27,7 @@
 #include <SDL3/SDL_cpuinfo.h>
 #include <SDL3/SDL_locale.h>
 #include <SDL3/SDL_misc.h>
+#include <SDL3/SDL_stdinc.h>
 
 namespace love
 {
@@ -96,6 +97,19 @@ love::system::System::PowerState System::getPowerInfo(int &seconds, int &percent
 bool System::openURL(const std::string &url) const
 {
 	return SDL_OpenURL(url.c_str());
+}
+
+bool System::takeEnvironmentVariable(const std::string &name, std::string &value) const
+{
+	const char *found = SDL_getenv(name.c_str());
+	if (found == nullptr)
+		return false;
+
+	value = found;
+	// SDL keeps a copy of the environment for the programs it starts.
+	SDL_UnsetEnvironmentVariable(SDL_GetEnvironment(), name.c_str());
+	SDL_unsetenv_unsafe(name.c_str());
+	return true;
 }
 
 std::vector<std::string> System::getPreferredLocales() const

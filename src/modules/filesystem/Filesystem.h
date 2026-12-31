@@ -206,6 +206,12 @@ public:
 	virtual std::string getAppdataDirectory() = 0;
 
 	/**
+	 * Uses another folder than the system's APPDATA directory, for a launcher
+	 * that keeps a game's files. Takes effect at the next setIdentity.
+	 **/
+	virtual void setAppdataDirectory(const std::string &path) = 0;
+
+	/**
 	 * Gets the full path of the save folder.
 	 **/
 	virtual std::string getSaveDirectory() = 0;

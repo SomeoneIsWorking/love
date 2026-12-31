@@ -95,6 +95,15 @@ int w_openURL(lua_State *L)
 	return 1;
 }
 
+int w_takeEnvironmentVariable(lua_State *L)
+{
+	std::string value;
+	if (!instance()->takeEnvironmentVariable(luax_checkstring(L, 1), value))
+		return 0;
+	luax_pushstring(L, value);
+	return 1;
+}
+
 int w_vibrate(lua_State *L)
 {
 	double seconds = luaL_optnumber(L, 1, 0.5);
@@ -183,6 +192,7 @@ static const luaL_Reg functions[] =
 	{ "getClipboardText", w_getClipboardText },
 	{ "getPowerInfo", w_getPowerInfo },
 	{ "openURL", w_openURL },
+	{ "takeEnvironmentVariable", w_takeEnvironmentVariable },
 	{ "vibrate", w_vibrate },
 	{ "hasBackgroundMusic", w_hasBackgroundMusic },
 	{ "getPreferredLocales", w_getPreferredLocales },

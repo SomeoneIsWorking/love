@@ -74,6 +74,7 @@ public:
 	const char *getWorkingDirectory() override;
 	std::string getUserDirectory() override;
 	std::string getAppdataDirectory() override;
+	void setAppdataDirectory(const std::string &path) override;
 	std::string getSaveDirectory() override;
 	std::string getSourceBaseDirectory() const override;
 
@@ -135,6 +136,9 @@ private:
 	std::map<std::string, StrongRef<Data>> mountedData;
 
 	std::string fullPaths[COMMONPATH_MAX_ENUM];
+
+	// Stands for the system's folder when it is not empty.
+	std::string chosenAppdata;
 
 	CommonPathMountInfo commonPathMountInfo[COMMONPATH_MAX_ENUM];
 

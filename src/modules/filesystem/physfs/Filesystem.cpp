@@ -618,6 +618,12 @@ std::string Filesystem::getFullCommonPath(CommonPath path)
 		return fullPaths[path];
 	}
 
+	if (path == COMMONPATH_USER_APPDATA && !chosenAppdata.empty())
+	{
+		fullPaths[path] = canonicalizeRealPath(chosenAppdata.c_str());
+		return fullPaths[path];
+	}
+
 #if defined(LOVE_MACOS) || defined(LOVE_IOS)
 
 	switch (path)
@@ -775,6 +781,12 @@ std::string Filesystem::getUserDirectory()
 std::string Filesystem::getAppdataDirectory()
 {
 	return getFullCommonPath(COMMONPATH_USER_APPDATA);
+}
+
+void Filesystem::setAppdataDirectory(const std::string &path)
+{
+	chosenAppdata = path;
+	fullPaths[COMMONPATH_USER_APPDATA].clear();
 }
 
 std::string Filesystem::getSaveDirectory()

@@ -102,6 +102,13 @@ public:
 	virtual bool openURL(const std::string &url) const = 0;
 
 	/**
+	 * Takes a variable out of the environment, so that no program started from
+	 * here inherits it. Its value is UTF-8 on every system.
+	 * @return Whether it was set.
+	 **/
+	virtual bool takeEnvironmentVariable(const std::string &name, std::string &value) const = 0;
+
+	/**
 	 * Vibrates for the specified amount of seconds.
 	 *
 	 * @param number of seconds to vibrate.
