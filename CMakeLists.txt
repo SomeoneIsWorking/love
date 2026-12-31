@@ -397,6 +397,7 @@ add_library(love_audio_openal STATIC
 	src/modules/audio/openal/Effect.h
 )
 target_link_libraries(love_audio_openal PUBLIC
+	lovedep::SDL
 	lovedep::OpenAL
 )
 
