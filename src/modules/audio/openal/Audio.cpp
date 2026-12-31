@@ -30,6 +30,10 @@
 #include "common/ios.h"
 #endif
 
+#ifdef LOVE_ANDROID
+#include <SDL3/SDL_events.h>
+#endif
+
 namespace love
 {
 namespace audio
@@ -104,6 +108,19 @@ static const char *getDeviceSpecifier(ALCdevice *device)
 
 	return alcGetString(device, deviceEnum);
 }
+
+#ifdef LOVE_ANDROID
+// The focus leaves the moment the player presses Home, and this is called at once, on the thread that says so. The window counts as minimized
+// only when Android stops the activity, which it may put off for seconds, and the main thread may be busy: until then the music would go on.
+static bool SDLCALL watchFocus(void *audio, SDL_Event *event)
+{
+	if (event->type == SDL_EVENT_WINDOW_FOCUS_LOST)
+		((Audio *) audio)->pauseContext();
+	else if (event->type == SDL_EVENT_WINDOW_FOCUS_GAINED)
+		((Audio *) audio)->resumeContext();
+	return true;
+}
+#endif
 
 Audio::Audio()
 	: love::audio::Audio("love.audio.openal")
@@ -215,6 +232,9 @@ Audio::Audio()
 	alcDeviceResumeSOFT = hasPauseDeviceExt
 		? (LPALCDEVICERESUMESOFT) alcGetProcAddress(device, "alcDeviceResumeSOFT")
 		: nullptr;
+	// Without the extension each source is paused by itself, which only the main thread may do.
+	if (alcDevicePauseSOFT && alcDeviceResumeSOFT)
+		SDL_AddEventWatch(watchFocus, this);
 #endif
 }
 
@@ -222,6 +242,9 @@ Audio::~Audio()
 {
 #ifdef LOVE_IOS
 	love::ios::destroyAudioSessionInterruptionHandler();
+#endif
+#ifdef LOVE_ANDROID
+	SDL_RemoveEventWatch(watchFocus, this);
 #endif
 	poolThread->setFinish();
 	poolThread->wait();
