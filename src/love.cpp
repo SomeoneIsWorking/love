@@ -86,6 +86,15 @@ static void get_app_arguments(int argc, char **argv, int &new_argc, char **&new_
 			temp_argv.push_back(std::string(argv[i]));
 	}
 
+#ifdef LOVE_MACOS
+	// A hidden run asks for no icon in the Dock. SDL reads this when its video starts, which is before boot.lua reads the arguments.
+	for (const std::string &arg : temp_argv)
+	{
+		if (arg == "--hidden")
+			SDL_SetHint(SDL_HINT_MAC_BACKGROUND_APP, "1");
+	}
+#endif
+
 	// If it exists, add the love file in love.app/Contents/Resources/ to argv.
 	std::string loveResourcesPath;
 	bool fused = true;
